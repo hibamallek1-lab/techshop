@@ -1,0 +1,8 @@
+{
+  "panier": [
+    { "id": 1, "nom": "Casque Bluetooth", "prix": 59.9, "quantite": 2, "image": "casque.jpg" },
+    { "id": 3, "nom": "Souris sans fil", "prix": 24.5, "quantite": 1, "image": "souris.jpg" }
+  ],
+  "tva": 0.19,
+  "fraisLivraison": 7.0
+}
